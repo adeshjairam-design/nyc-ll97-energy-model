@@ -121,13 +121,12 @@ def swh_loop(model, office_sched, kitchen_sched):
 
 
 def cooling_unit(model, zone):
-    fan = M.FanConstantVolume(model, model.alwaysOnDiscreteSchedule())
+    fan = M.FanOnOff(model, model.alwaysOnDiscreteSchedule())  # cycling fan needs On/Off type
     fan.setFanTotalEfficiency(0.5)
     fan.setPressureRise(150)  # Pa, ductless head
     coil = M.CoilCoolingDXSingleSpeed(model)
     coil.setRatedCOP(DX_COP)
-    heat = M.CoilHeatingElectric(model, model.alwaysOffDiscreteSchedule())  # cooling only
-    heat.setNominalCapacity(0.0)
+    heat = M.CoilHeatingElectric(model, model.alwaysOffDiscreteSchedule())  # cooling only: coil never available
     ptac = M.ZoneHVACPackagedTerminalAirConditioner(
         model, model.alwaysOnDiscreteSchedule(), fan, heat, coil)
     ptac.setName(f"Split DX {zone.nameString().replace('TZ_', '')}")
@@ -151,15 +150,15 @@ def radiator(model, zone, loop):
 def main():
     if not OSM.exists():
         sys.exit(f"Not found: {OSM}")
-    shutil.copy(OSM, BACKUP)
     om = M.Model.load(openstudio.path(str(OSM)))
     if not om.is_initialized():
         sys.exit("Could not open model")
     model = om.get()
 
     if model.getPlantLoops():
-        sys.exit("Model already has plant loops. Restore model/baseline_before_05.osm "
-                 "or an earlier backup before re-running.")
+        sys.exit("Model already has HVAC. Restore the backup first:\n"
+                 "  Copy-Item model\\baseline_before_05.osm model\\baseline.osm -Force")
+    shutil.copy(OSM, BACKUP)
 
     office_occ = find_schedule(model, "Office occupancy")
     kitchen_gas = find_schedule(model, "Kitchen gas")
