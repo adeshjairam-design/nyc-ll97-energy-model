@@ -72,3 +72,11 @@ Each entry: date, decision, reason, source.
 
 \- Roof: two wood water tanks, elevator bulkhead, skylight.
 
+
+## 2026-12-30: Constructions (assumed, to calibrate)
+- Exterior wall: 12" multi-wythe brick + plaster, uninsulated, U-0.276.
+- Roof: built-up roofing, R-10 insulation (1986 reroof assumed), concrete deck, U-0.086.
+- Windows: 1986 double clear, aluminum frame, U-0.70 / SHGC 0.55 / VT 0.60.
+- Party walls: brick, adiabatic.
+- Zone splits (front/core/rear): air boundaries, no physical wall.
+- Ground floor: 6" slab on grade. Building may have a basement; revisit.
