@@ -1,0 +1,13 @@
+# Big raw downloads (the script can download them again)
+data/raw/
+
+# OpenStudio / EnergyPlus run output
+**/run/
+*.sql
+*.err
+*.eso
+*.audit
+
+# Python
+__pycache__/
+.venv/
