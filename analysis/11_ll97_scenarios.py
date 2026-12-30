@@ -10,6 +10,7 @@ Run from the project folder (OpenStudio App can stay open, it isn't touched):
     py analysis\\11_ll97_scenarios.py                 # all scenarios (~3 min each)
     py analysis\\11_ll97_scenarios.py baseline base50  # just these
     py analysis\\11_ll97_scenarios.py --list
+    py analysis\\11_ll97_scenarios.py heatpump package_hp   (needs baseline run first)
 Outputs:
     model/scenarios/<name>/...                 (models + simulation runs)
     data/processed/ll97_scenarios.csv
@@ -76,6 +77,76 @@ def led_lighting(model, lpd_office=0.6):
             d.setWattsperSpaceFloorArea(lpd_office / FT2)
 
 
+
+# ---- heat pumps: cold-climate ductless heat pumps replace steam + split AC ----
+HP_HEAT_OVERSIZE = 1.3      # cold-climate units keep more capacity in the cold than E+ default curves
+HP_COOL_OVERSIZE = 1.15
+HP_HEAT_COP, HP_COOL_COP = 3.5, 4.0
+HP_MIN_OAT_C = -20.0        # compressor runs down to -4 F; electric backup below / when short
+CFM_PER_TON = 400
+
+
+def zone_design_loads():
+    """Heating and cooling design loads (W) per zone from the baseline scenario's sizing run."""
+    sql = OUT / "baseline" / "run" / "eplusout.sql"
+    if not sql.exists():
+        sys.exit("Heat pump sizing needs the baseline run first:  py analysis\\11_ll97_scenarios.py baseline")
+    with sqlite3.connect(sql) as con:
+        rows = con.execute("SELECT ZoneName, LoadType, UserDesLoad FROM ZoneSizes").fetchall()
+    loads = {}
+    for zone, kind, w in rows:
+        loads.setdefault(zone.upper(), {"Heating": 0.0, "Cooling": 0.0})[kind] = max(w or 0.0, 0.0)
+    return loads
+
+
+def heat_pumps(model):
+    loads = zone_design_loads()
+    for z in model.getThermalZones():
+        for eq in list(z.equipment()):
+            for cast in ("to_ZoneHVACBaseboardConvectiveWater", "to_ZoneHVACPackagedTerminalAirConditioner"):
+                o = getattr(eq, cast)()
+                if o.is_initialized():
+                    o.get().remove()
+    for loop in model.getPlantLoops():
+        if loop.nameString().startswith("Heating loop"):
+            loop.remove()
+
+    total_kw = 0.0
+    for z in model.getThermalZones():
+        L = loads.get(z.nameString().upper(), {"Heating": 0.0, "Cooling": 0.0})
+        cap = max(HP_HEAT_OVERSIZE * L["Heating"], HP_COOL_OVERSIZE * L["Cooling"], 2000.0)
+        flow = cap / 3517.0 * CFM_PER_TON * CFM
+        total_kw += cap / 1000
+
+        fan = M.FanOnOff(model, model.alwaysOnDiscreteSchedule())
+        fan.setFanTotalEfficiency(0.55)
+        fan.setPressureRise(150)
+        fan.setMaximumFlowRate(flow)
+        clg = M.CoilCoolingDXSingleSpeed(model)
+        clg.setRatedCOP(HP_COOL_COP)
+        clg.setRatedTotalCoolingCapacity(cap)
+        clg.setRatedAirFlowRate(flow)
+        htg = M.CoilHeatingDXSingleSpeed(model)
+        htg.setRatedCOP(HP_HEAT_COP)
+        htg.setRatedTotalHeatingCapacity(cap)
+        htg.setRatedAirFlowRate(flow)
+        htg.setMinimumOutdoorDryBulbTemperatureforCompressorOperation(HP_MIN_OAT_C)
+        supp = M.CoilHeatingElectric(model, model.alwaysOnDiscreteSchedule())
+
+        hp = M.ZoneHVACPackagedTerminalHeatPump(
+            model, model.alwaysOnDiscreteSchedule(), fan, htg, clg, supp)
+        hp.setName(f"Heat pump {z.nameString().replace('TZ_', '')}")
+        hp.setSupplyAirFlowRateDuringCoolingOperation(flow)
+        hp.setSupplyAirFlowRateDuringHeatingOperation(flow)
+        hp.setOutdoorAirFlowRateDuringCoolingOperation(0.0)
+        hp.setOutdoorAirFlowRateDuringHeatingOperation(0.0)
+        hp.setOutdoorAirFlowRateWhenNoCoolingorHeatingisNeeded(0.0)
+        hp.setSupplyAirFanOperatingModeSchedule(model.alwaysOffDiscreteSchedule())
+        hp.addToThermalZone(z)
+    print(f"  heat pumps: {len(model.getThermalZones())} zones, {total_kw:.0f} kW "
+          f"({total_kw / 3.517:.0f} tons) total rated capacity")
+
+
 SCENARIOS = {
     "baseline":  ("Calibrated baseline (v6)", lambda m: None),
     "base25":    ("Base load -25%", lambda m: scale_base_load(m, 0.75)),
@@ -87,6 +158,10 @@ SCENARIOS = {
     "envelope":  ("Windows + air sealing", lambda m: (new_windows(m), air_seal(m))),
     "package":   ("Base load -50% + LED + windows + air sealing",
                   lambda m: (scale_base_load(m, 0.5), led_lighting(m), new_windows(m), air_seal(m))),
+    "heatpump":  ("Cold-climate heat pumps replace steam boiler + split AC", heat_pumps),
+    "package_hp": ("Package + heat pumps",
+                   lambda m: (scale_base_load(m, 0.5), led_lighting(m), new_windows(m), air_seal(m),
+                              heat_pumps(m))),
 }
 
 

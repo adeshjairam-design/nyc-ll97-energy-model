@@ -1,0 +1,5 @@
+{
+  "seed_file": "heatpump.osm",
+  "weather_file": "C:\\Projects\\nyc-ll97-energy-model\\weather\\USA_NY_LaGuardia_AMY2025.epw",
+  "steps": []
+}
