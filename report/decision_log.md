@@ -80,3 +80,11 @@ Each entry: date, decision, reason, source.
 - Party walls: brick, adiabatic.
 - Zone splits (front/core/rear): air boundaries, no physical wall.
 - Ground floor: 6" slab on grade. Building may have a basement; revisit.
+
+## 2026-12-30: Space types and loads (assumed, to calibrate)
+- Office (floors 2-12): 200 ft2/person, LPD 1.1 W/ft2, EPD 0.75 W/ft2.
+- Ground floor: retail (L01_Front), restaurant dining (L01_Core), restaurant kitchen (L01_Rear).
+- Kitchen gas cooking: 88 kW (~300 kBtu/h), 60% lost to hood. ~790 MMBtu/yr estimated.
+- Infiltration: 0.40 cfm/ft2 of exterior surface, always on (leaky 1912 masonry + old windows).
+- Heating setpoint: 72 F constant (steam, no setback).
+- Cooling setpoint: 75 F occupied / 85 F unoccupied (office); 74 F during restaurant hours.
