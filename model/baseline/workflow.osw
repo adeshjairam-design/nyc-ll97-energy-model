@@ -11,6 +11,6 @@
          "name" : "OpenStudio Results"
       }
    ],
-   "updated_at" : "20261230T222107Z",
-   "weather_file" : "USA_NY_New.York-LaGuardia.AP.725030_TMYx.epw"
+   "updated_at" : "20261230T232809Z",
+   "weather_file" : "USA_NY_LaGuardia_AMY2025.epw"
 }

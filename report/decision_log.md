@@ -88,3 +88,9 @@ Each entry: date, decision, reason, source.
 - Infiltration: 0.40 cfm/ft2 of exterior surface, always on (leaky 1912 masonry + old windows).
 - Heating setpoint: 72 F constant (steam, no setback).
 - Cooling setpoint: 75 F occupied / 85 F unoccupied (office); 74 F during restaurant hours.
+
+## 2026-12-30: Calibration v3
+- Base load heat 50% lost (basement / machine room / rooftop rejection); heating 72 F constant; boiler 0.62.
+- Elec: NMBE -3.9%, CV(RMSE) 6.2% -> passes ASHRAE G14.
+- Gas: NMBE +10.2%, CV(RMSE) 42.3%. Jan-Oct track well; Nov-Dec low.
+- Dec 2025 was ~5 F below normal (coldest Dec since 2010); model uses TMYx. Next: rerun with actual 2025 (AMY) weather before changing building inputs.

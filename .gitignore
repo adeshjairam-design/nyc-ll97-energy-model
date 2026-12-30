@@ -12,3 +12,6 @@ data/raw/
 __pycache__/
 .venv/
 model/baseline_before_*.osm
+
+weather/*.psv
+weather/amy_build/
