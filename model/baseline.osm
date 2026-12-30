@@ -12407,15 +12407,6 @@ OS:GasEquipment:Definition,
   0.2,                                    !- Fraction Radiant
   0.6;                                    !- Fraction Lost
 
-OS:GasEquipment,
-  {60de0dc0-c5a9-4a22-8cb6-8ec8abb7f8e1}, !- Handle
-  Gas Equipment 1,                        !- Name
-  {eeb5f2ad-43dc-4f9b-96b9-54b16a5feeb3}, !- Gas Equipment Definition Name
-  {b13a2ca2-aa3f-452b-a926-a8d6fc4c4d2e}, !- Space or SpaceType Name
-  {299eaa2e-668d-4801-97b1-cbe4eb64a629}, !- Schedule Name
-  ,                                       !- Multiplier
-  General;                                !- End-Use Subcategory
-
 OS:DesignSpecification:OutdoorAir,
   {2d2e27fa-5c8a-4646-8031-9246a9375c00}, !- Handle
   Restaurant kitchen OA,                  !- Name
@@ -14224,7 +14215,7 @@ OS:Schedule:Day,
 OS:ThermostatSetpoint:DualSetpoint,
   {a295811a-7077-4b4e-9f8d-692ee71bce39}, !- Handle
   Office thermostat,                      !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:Schedule:Ruleset,
@@ -15078,7 +15069,7 @@ OS:Schedule:Day,
 OS:ThermostatSetpoint:DualSetpoint,
   {8d05e6ea-a74e-420b-a6e2-6952efcb2010}, !- Handle
   Restaurant/retail thermostat,           !- Name
-  {07d8bd54-ba3f-4073-aeec-6fefbab5217b}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {6aa86682-bc9c-4c29-b9fa-ae63467a9411}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:Schedule:Ruleset,
@@ -15504,205 +15495,205 @@ OS:Schedule:Day,
 OS:ThermostatSetpoint:DualSetpoint,
   {b1726f1e-5b23-4830-a43f-0f2977db5701}, !- Handle
   Office thermostat 1,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {98335a9f-565d-4051-876d-3a45a4e6e89e}, !- Handle
   Office thermostat 2,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {3d5b6b48-ec3a-4f53-9776-c3308365165b}, !- Handle
   Office thermostat 3,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {6a8854a5-edbd-4f19-9e04-765b25aa3be4}, !- Handle
   Restaurant/retail thermostat 1,         !- Name
-  {07d8bd54-ba3f-4073-aeec-6fefbab5217b}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {6aa86682-bc9c-4c29-b9fa-ae63467a9411}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {897321d9-5893-4d9a-b891-bf8a38b61541}, !- Handle
   Office thermostat 4,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {f89c507e-5966-4767-9c34-2c40be0f3bdc}, !- Handle
   Restaurant/retail thermostat 2,         !- Name
-  {07d8bd54-ba3f-4073-aeec-6fefbab5217b}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {6aa86682-bc9c-4c29-b9fa-ae63467a9411}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {18e68fdc-7bcd-45b5-b522-2cf9303817a8}, !- Handle
   Office thermostat 5,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {8996f126-b2a8-4c91-bf3f-288866cb8a2a}, !- Handle
   Office thermostat 6,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {2a964861-ca21-4c53-863f-5cc0db9aa075}, !- Handle
   Office thermostat 7,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {d9575725-c1d1-4700-9448-868d4b2e6a99}, !- Handle
   Office thermostat 8,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {9892fdae-4218-46e5-a582-636fc0fedf06}, !- Handle
   Office thermostat 9,                    !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {e1fc0844-6469-4a52-b04b-7c32fb94c86d}, !- Handle
   Office thermostat 10,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {06d16d55-91dd-4c32-a8eb-e66e8aaccb35}, !- Handle
   Office thermostat 11,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {59501dcd-621b-4c3c-a0d3-c2aef3b1b29e}, !- Handle
   Office thermostat 12,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {f6247f69-0f6e-4c3a-b18a-e71e2940c634}, !- Handle
   Office thermostat 13,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {57272203-dc55-44f6-b7d3-ee6b85adbcec}, !- Handle
   Office thermostat 14,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {72067048-08cc-4ce5-b052-5c9a4d5a3fe8}, !- Handle
   Office thermostat 15,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {f3ebaa99-ffa0-460e-8b84-e2dace245fec}, !- Handle
   Office thermostat 16,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {3565c394-4ec0-4e52-99b4-8fb4e9d35ca4}, !- Handle
   Office thermostat 17,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {1a823229-51ef-4663-8255-7f3122f4033c}, !- Handle
   Office thermostat 18,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {64e2b2f5-5af8-4b47-b1ea-2cc30fa3f0c4}, !- Handle
   Office thermostat 19,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {a5905a51-68cd-49e0-a5dd-1bac38ec0636}, !- Handle
   Office thermostat 20,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {1591fd1a-6838-49a3-adcb-f5b29ca330c5}, !- Handle
   Office thermostat 21,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {382bc77b-ac56-4c3b-a54d-02a45bb06793}, !- Handle
   Office thermostat 22,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {a8569442-7f72-4dbb-a2ef-6757e9f59201}, !- Handle
   Office thermostat 23,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {8057b5be-1d99-4ae5-8420-34c599d13850}, !- Handle
   Office thermostat 24,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {50feb955-01a4-41f9-9739-fc6396a37883}, !- Handle
   Office thermostat 25,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {0901e82c-c5d2-46c4-a3da-c6f1ebd664e7}, !- Handle
   Office thermostat 26,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {f956334e-1fc1-4c69-80f7-df8d6e13efe4}, !- Handle
   Office thermostat 27,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {5c24e380-40c6-459f-a695-86363e88068c}, !- Handle
   Office thermostat 28,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {a5b26c4b-595f-4f96-b22e-d244f1ac40d8}, !- Handle
   Office thermostat 29,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {23184da3-9208-4a5f-8871-ac60f562d517}, !- Handle
   Office thermostat 30,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {4de1179f-99d3-4e1e-8d9d-5bd54e5a41bf}, !- Handle
   Office thermostat 31,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:ThermostatSetpoint:DualSetpoint,
   {ea23585e-401f-4348-b4c0-3d986fee1c54}, !- Handle
   Office thermostat 32,                   !- Name
-  {fe9898c6-66f4-4b87-8989-c0ab91ce39d6}, !- Heating Setpoint Temperature Schedule Name
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Heating Setpoint Temperature Schedule Name
   {c8127418-fa04-4c2e-842a-7211fb4d2fca}; !- Cooling Setpoint Temperature Schedule Name
 
 OS:PlantLoop,
@@ -15943,7 +15934,8 @@ OS:Sizing:Plant,
 
 OS:AvailabilityManagerAssignmentList,
   {dc9f226a-a1ef-44fc-bf18-9c7f93810a24}, !- Handle
-  Plant Loop 1 AvailabilityManagerAssignmentList; !- Name
+  Plant Loop 1 AvailabilityManagerAssignmentList, !- Name
+  {2b91dcdf-cdbd-4d0c-89ba-a00e1aed9280}; !- Availability Manager Name 1
 
 OS:Pump:VariableSpeed,
   {c8d180bd-68e2-4500-9031-34234a02e4e2}, !- Handle
@@ -16010,7 +16002,7 @@ OS:Boiler:HotWater,
   Gas boiler,                             !- Name
   NaturalGas,                             !- Fuel Type
   ,                                       !- Nominal Capacity {W}
-  0.7,                                    !- Nominal Thermal Efficiency
+  0.62,                                   !- Nominal Thermal Efficiency
   ,                                       !- Efficiency Curve Temperature Evaluation Variable
   ,                                       !- Normalized Boiler Efficiency Curve Name
   ,                                       !- Design Water Flow Rate {m3/s}
@@ -16629,8 +16621,7 @@ OS:WaterUse:Connections,
   None,                                   !- Drain Water Heat Exchanger Type
   Plant,                                  !- Drain Water Heat Exchanger Destination
   ,                                       !- Drain Water Heat Exchanger U-Factor Times Area {W/K}
-  {d2d6a2c3-9fb5-4b2d-b3db-15cacf73a900}, !- Water Use Equipment Name 1
-  {b39f94e1-8b26-4bca-8b85-c5faa617cf8f}; !- Water Use Equipment Name 2
+  {b39f94e1-8b26-4bca-8b85-c5faa617cf8f}; !- Water Use Equipment Name 1
 
 OS:WaterUse:Equipment:Definition,
   {4e8b2cce-d81e-412c-abbd-39a55f385f3e}, !- Handle
@@ -16639,18 +16630,11 @@ OS:WaterUse:Equipment:Definition,
   0.0001892706,                           !- Peak Flow Rate {m3/s}
   {f6f61c80-6b23-4c8b-b40e-1ab0648b9f37}; !- Target Temperature Schedule Name
 
-OS:WaterUse:Equipment,
-  {d2d6a2c3-9fb5-4b2d-b3db-15cacf73a900}, !- Handle
-  Restaurant hot water,                   !- Name
-  {4e8b2cce-d81e-412c-abbd-39a55f385f3e}, !- Water Use Equipment Definition Name
-  ,                                       !- Space Name
-  {299eaa2e-668d-4801-97b1-cbe4eb64a629}; !- Flow Rate Fraction Schedule Name
-
 OS:WaterUse:Equipment:Definition,
   {82bc914f-9f45-4c15-8aeb-dd257ad24622}, !- Handle
   Office restroom hot water,              !- Name
   ,                                       !- End-Use Subcategory
-  0.0001261804,                           !- Peak Flow Rate {m3/s}
+  3.15451e-05,                            !- Peak Flow Rate {m3/s}
   {f6f61c80-6b23-4c8b-b40e-1ab0648b9f37}; !- Target Temperature Schedule Name
 
 OS:WaterUse:Equipment,
@@ -26150,4 +26134,80 @@ OS:StandardsInformation:Construction,
 OS:StandardsInformation:Construction,
   {2694ac8e-ba50-4042-bf73-5ff41d7ba3ee}, !- Handle
   {cc570c88-4bf3-45b4-8ad5-f1ce289769c9}; !- Construction Name
+
+OS:Schedule:Ruleset,
+  {a041aaff-1459-4c20-baad-5e09e75681a1}, !- Handle
+  Heating 70F day / 64F night,            !- Name
+  {0363b501-3fce-466d-93e2-a0a6be722c09}, !- Schedule Type Limits Name
+  {2b8d5309-a9f7-467f-9c7a-23e3c8e9de45}, !- Default Day Schedule Name
+  ,                                       !- Summer Design Day Schedule Name
+  {449be8bf-0d6a-4cb6-b944-6bd426e238bf}; !- Winter Design Day Schedule Name
+
+OS:Schedule:Day,
+  {2b8d5309-a9f7-467f-9c7a-23e3c8e9de45}, !- Handle
+  Schedule Day 73,                        !- Name
+  {0363b501-3fce-466d-93e2-a0a6be722c09}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  6,                                      !- Hour 1
+  0,                                      !- Minute 1
+  17.7777777777778,                       !- Value Until Time 1
+  22,                                     !- Hour 2
+  0,                                      !- Minute 2
+  21.1111111111111,                       !- Value Until Time 2
+  24,                                     !- Hour 3
+  0,                                      !- Minute 3
+  17.7777777777778;                       !- Value Until Time 3
+
+OS:Schedule:Day,
+  {449be8bf-0d6a-4cb6-b944-6bd426e238bf}, !- Handle
+  Schedule Day 74,                        !- Name
+  {0363b501-3fce-466d-93e2-a0a6be722c09}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  6,                                      !- Hour 1
+  0,                                      !- Minute 1
+  17.7777777777778,                       !- Value Until Time 1
+  22,                                     !- Hour 2
+  0,                                      !- Minute 2
+  21.1111111111111,                       !- Value Until Time 2
+  24,                                     !- Hour 3
+  0,                                      !- Minute 3
+  17.7777777777778;                       !- Value Until Time 3
+
+OS:AvailabilityManager:HighTemperatureTurnOff,
+  {2b91dcdf-cdbd-4d0c-89ba-a00e1aed9280}, !- Handle
+  Warm-weather shutdown 55F,              !- Name
+  {0b811e51-55d8-45ea-896c-aebaba40e8af}, !- Sensor Node Name
+  12.7777777777778;                       !- Temperature {C}
+
+OS:Node,
+  {0b811e51-55d8-45ea-896c-aebaba40e8af}, !- Handle
+  Model Outdoor Air Node,                 !- Name
+  ,                                       !- Inlet Port
+  ;                                       !- Outlet Port
+
+OS:ElectricEquipment:Definition,
+  {5879385f-b6cc-4005-ae86-8d25d09b677d}, !- Handle
+  Base load 24/7 (unexplained),           !- Name
+  Watts/Area,                             !- Design Level Calculation Method
+  ,                                       !- Design Level {W}
+  27.193036842214,                        !- Watts per Space Floor Area {W/m2}
+  ,                                       !- Watts per Person {W/person}
+  ,                                       !- Fraction Latent
+  ,                                       !- Fraction Radiant
+  0.5;                                    !- Fraction Lost
+
+OS:ElectricEquipment,
+  {bcf50362-50f1-4787-a0f4-16fe7b3fee54}, !- Handle
+  Base load 24/7 (unexplained),           !- Name
+  {5879385f-b6cc-4005-ae86-8d25d09b677d}, !- Electric Equipment Definition Name
+  {10135794-a61a-44f3-a5af-60a0ca2ff4c3}, !- Space or SpaceType Name
+  {5003bd2e-0bea-4d2d-8f2c-72701298639c}, !- Schedule Name
+  ,                                       !- Multiplier
+  General;                                !- End-Use Subcategory
+
+OS:Schedule:Constant,
+  {b7fb5c81-b3fe-4c6a-8958-b44d2906640c}, !- Handle
+  Heating 72F constant (v3),              !- Name
+  {0363b501-3fce-466d-93e2-a0a6be722c09}, !- Schedule Type Limits Name
+  22.2222222222222;                       !- Value
 
