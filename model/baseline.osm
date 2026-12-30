@@ -10517,13 +10517,13 @@ OS:DesignSpecification:OutdoorAir,
 
 OS:SpaceInfiltration:DesignFlowRate,
   {b71f3ee0-6562-4caf-a73f-4c1b6042a9fb}, !- Handle
-  Office (pre-war loft) infiltration 0.3 cfm/ft2 ext, !- Name
+  Office (pre-war loft) infiltration 0.4 cfm/ft2 ext, !- Name
   {10135794-a61a-44f3-a5af-60a0ca2ff4c3}, !- Space or SpaceType Name
   {5003bd2e-0bea-4d2d-8f2c-72701298639c}, !- Schedule Name
   Flow/ExteriorArea,                      !- Design Flow Rate Calculation Method
   ,                                       !- Design Flow Rate {m3/s}
   ,                                       !- Flow per Space Floor Area {m3/s-m2}
-  0.00152399856883047,                    !- Flow per Exterior Surface Area {m3/s-m2}
+  0.00203199809177396,                    !- Flow per Exterior Surface Area {m3/s-m2}
   ,                                       !- Air Changes per Hour {1/hr}
   ,                                       !- Constant Term Coefficient
   ,                                       !- Temperature Term Coefficient
@@ -11470,13 +11470,13 @@ OS:DesignSpecification:OutdoorAir,
 
 OS:SpaceInfiltration:DesignFlowRate,
   {1ca0ad18-b816-4161-b5a6-11bbe19135c8}, !- Handle
-  Restaurant dining infiltration 0.3 cfm/ft2 ext, !- Name
+  Restaurant dining infiltration 0.4 cfm/ft2 ext, !- Name
   {12f117a6-ff07-43bb-8792-5c67814be44e}, !- Space or SpaceType Name
   {5003bd2e-0bea-4d2d-8f2c-72701298639c}, !- Schedule Name
   Flow/ExteriorArea,                      !- Design Flow Rate Calculation Method
   ,                                       !- Design Flow Rate {m3/s}
   ,                                       !- Flow per Space Floor Area {m3/s-m2}
-  0.00152399856883047,                    !- Flow per Exterior Surface Area {m3/s-m2}
+  0.00203199809177396,                    !- Flow per Exterior Surface Area {m3/s-m2}
   ,                                       !- Air Changes per Hour {1/hr}
   ,                                       !- Constant Term Coefficient
   ,                                       !- Temperature Term Coefficient
@@ -12420,13 +12420,13 @@ OS:DesignSpecification:OutdoorAir,
 
 OS:SpaceInfiltration:DesignFlowRate,
   {da56496f-19a3-4d96-9d91-1cd3c6ff6796}, !- Handle
-  Restaurant kitchen infiltration 0.3 cfm/ft2 ext, !- Name
+  Restaurant kitchen infiltration 0.4 cfm/ft2 ext, !- Name
   {b13a2ca2-aa3f-452b-a926-a8d6fc4c4d2e}, !- Space or SpaceType Name
   {5003bd2e-0bea-4d2d-8f2c-72701298639c}, !- Schedule Name
   Flow/ExteriorArea,                      !- Design Flow Rate Calculation Method
   ,                                       !- Design Flow Rate {m3/s}
   ,                                       !- Flow per Space Floor Area {m3/s-m2}
-  0.00152399856883047,                    !- Flow per Exterior Surface Area {m3/s-m2}
+  0.00203199809177396,                    !- Flow per Exterior Surface Area {m3/s-m2}
   ,                                       !- Air Changes per Hour {1/hr}
   ,                                       !- Constant Term Coefficient
   ,                                       !- Temperature Term Coefficient
@@ -13779,13 +13779,13 @@ OS:DesignSpecification:OutdoorAir,
 
 OS:SpaceInfiltration:DesignFlowRate,
   {19df93da-0513-4ec2-bf11-2a0279ef9072}, !- Handle
-  Retail storefront infiltration 0.3 cfm/ft2 ext, !- Name
+  Retail storefront infiltration 0.4 cfm/ft2 ext, !- Name
   {c53c5fb1-1d4b-47ed-9e24-44ece9fcfee9}, !- Space or SpaceType Name
   {5003bd2e-0bea-4d2d-8f2c-72701298639c}, !- Schedule Name
   Flow/ExteriorArea,                      !- Design Flow Rate Calculation Method
   ,                                       !- Design Flow Rate {m3/s}
   ,                                       !- Flow per Space Floor Area {m3/s-m2}
-  0.00152399856883047,                    !- Flow per Exterior Surface Area {m3/s-m2}
+  0.00203199809177396,                    !- Flow per Exterior Surface Area {m3/s-m2}
   ,                                       !- Air Changes per Hour {1/hr}
   ,                                       !- Constant Term Coefficient
   ,                                       !- Temperature Term Coefficient
@@ -16003,7 +16003,7 @@ OS:Boiler:HotWater,
   Gas boiler,                             !- Name
   NaturalGas,                             !- Fuel Type
   ,                                       !- Nominal Capacity {W}
-  0.62,                                   !- Nominal Thermal Efficiency
+  0.57,                                   !- Nominal Thermal Efficiency
   ,                                       !- Efficiency Curve Temperature Evaluation Variable
   ,                                       !- Normalized Boiler Efficiency Curve Name
   ,                                       !- Design Water Flow Rate {m3/s}

@@ -94,3 +94,9 @@ Each entry: date, decision, reason, source.
 - Elec: NMBE -3.9%, CV(RMSE) 6.2% -> passes ASHRAE G14.
 - Gas: NMBE +10.2%, CV(RMSE) 42.3%. Jan-Oct track well; Nov-Dec low.
 - Dec 2025 was ~5 F below normal (coldest Dec since 2010); model uses TMYx. Next: rerun with actual 2025 (AMY) weather before changing building inputs.
+
+## 2026-12-30: Calibration v4 (AMY) -> v5
+- ISD-Lite ended Aug 2025; built AMY 2025 from NOAA GHCNh USW00014732 (temp, dew point, RH, pressure, wind) on TMYx solar. Dec 2025 mean 34.6 F vs 37.1 F TMYx.
+- v4_amy: elec NMBE -3.8% / CV 5.7% (pass); gas NMBE +11.9% / CV 36.6%.
+- Gas pattern: Jan model +19% (too steep), Mar/Nov/Dec model -26 to -39% (boiler off too early).
+- v5: infiltration 0.40 -> 0.30 cfm/ft2; warm-weather shutdown 55 -> 62 F (NYC heat law 62 F night minimum); office DHW 1.0 gpm.

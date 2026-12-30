@@ -31,7 +31,7 @@ OSM = ROOT / "model" / "baseline.osm"
 BACKUP = ROOT / "model" / "baseline_before_10.osm"
 M = openstudio.model
 
-INFIL_CFM_FT2 = 0.30
+INFIL_CFM_FT2 = 0.40
 SHUTDOWN_F = 62
 OFFICE_DHW_GPM = 1.0
 CFM, FT2, GPM = 0.000471947, 0.09290304, 6.30902e-5
