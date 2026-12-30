@@ -11,3 +11,4 @@ data/raw/
 # Python
 __pycache__/
 .venv/
+model/baseline_before_*.osm
