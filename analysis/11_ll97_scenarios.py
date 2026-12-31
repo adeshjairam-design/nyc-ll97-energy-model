@@ -77,7 +77,6 @@ def led_lighting(model, lpd_office=0.6):
             d.setWattsperSpaceFloorArea(lpd_office / FT2)
 
 
-
 # ---- heat pumps: cold-climate ductless heat pumps replace steam + split AC ----
 HP_HEAT_OVERSIZE = 1.3      # cold-climate units keep more capacity in the cold than E+ default curves
 HP_COOL_OVERSIZE = 1.15
@@ -147,6 +146,15 @@ def heat_pumps(model):
           f"({total_kw / 3.517:.0f} tons) total rated capacity")
 
 
+def electric_dhw(model):
+    """Gas water heater -> electric (resistance, conservative; a heat pump water heater would use ~1/3 the energy)."""
+    for wh in model.getWaterHeaterMixeds():
+        wh.setHeaterFuelType("Electricity")
+        wh.setHeaterThermalEfficiency(1.0)
+        wh.setOffCycleParasiticFuelType("Electricity")
+        wh.setOnCycleParasiticFuelType("Electricity")
+
+
 SCENARIOS = {
     "baseline":  ("Calibrated baseline (v6)", lambda m: None),
     "base25":    ("Base load -25%", lambda m: scale_base_load(m, 0.75)),
@@ -162,6 +170,9 @@ SCENARIOS = {
     "package_hp": ("Package + heat pumps",
                    lambda m: (scale_base_load(m, 0.5), led_lighting(m), new_windows(m), air_seal(m),
                               heat_pumps(m))),
+    "all_electric": ("Base load -60% + LED + envelope + heat pumps + electric hot water",
+                     lambda m: (scale_base_load(m, 0.4), led_lighting(m), new_windows(m), air_seal(m),
+                                heat_pumps(m), electric_dhw(m))),
 }
 
 
@@ -239,7 +250,7 @@ def ll97(kwh, kbtu):
 def main():
     if "--list" in sys.argv:
         for k, (desc, _) in SCENARIOS.items():
-            print(f"{k:10s} {desc}")
+            print(f"{k:12s} {desc}")
         return
     names = [a for a in sys.argv[1:] if not a.startswith("--")] or list(SCENARIOS)
     bad = [n for n in names if n not in SCENARIOS]
